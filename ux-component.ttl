@@ -396,7 +396,7 @@ ekgux:Surface rdf:type owl:Class ;
 ekgux:Tab rdf:type owl:Class ;
           rdfs:subClassOf ekgux:Element ;
           <http://purl.org/dc/elements/1.1/creator> <http://orcid.org/0000-0003-2309-5068> ;
-          rdfs:isDefinedBy """Tabs organize content across different screens, data sets, and other interactions.
+          rdfs:comment """Tabs organize content across different screens, data sets, and other interactions.
 
 Tabs organize and allow navigation between groups of content that are related and at the same level of hierarchy.
 
