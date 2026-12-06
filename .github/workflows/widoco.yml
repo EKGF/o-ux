@@ -25,7 +25,7 @@ jobs:
       # Install the right JVM to run Widoco with
       #
       - name: Install the JVM
-        uses: actions/setup-java@v2
+        uses: actions/setup-java@v6
         with:
           distribution: 'zulu'
           java-version: '8'
