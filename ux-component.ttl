@@ -16,8 +16,8 @@
                                              <http://purl.org/dc/elements/1.1/date> "2021-06-15" ;
                                              <http://purl.org/dc/elements/1.1/title> "The EKG/UX Component Ontology" ;
                                              <http://purl.org/dc/terms/rights> <https://ekgf.github.io/o-ux/LICENSE> ;
-                                             vann:preferredNamespacePrefix "ekgux" ,
-                                                                           "https://ekgf.github.io/o-ux/component#" ;
+                                             vann:preferredNamespacePrefix "ekgux" ;
+                                             vann:preferredNamespaceUri "https://ekgf.github.io/o-ux/component#" ;
                                              rdfs:comment """The core concept in the EKG/UX Component Ontology is the class Component which represents the information that is needed for a given user interface (or report) component.
 
 These Components form a tree-like structure where a parent Component
