@@ -4,4 +4,6 @@
 # Family "Ontologies", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
 <https://github.com/EKGF/o-ux> a artgov:Repository ;
     dct:title "EKG/UX Component Ontology" ;
-    artgov:inFamily <urn:uuid:a6e4a9b9-ef39-49f6-bda4-f6bc52a34143> .
+    artgov:inFamily <urn:uuid:a6e4a9b9-ef39-49f6-bda4-f6bc52a34143> ;
+    # Below the main ontologies, in the group "Other ontologies".
+    artgov:inModule <urn:uuid:0ec04a55-f0c1-4b1a-ab4e-4e5d56fba333> .
